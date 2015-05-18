@@ -4,7 +4,7 @@
 * [Manager](#manager)  
 * [Bouncer](#bouncer)  
  * [Lockskip Reasons](#lockskip-reasons)  
-  *[Test](_edit)  
+  * [Test](Commands/_edit)  
 * [User](#user)  
   
   
