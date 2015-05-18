@@ -1,10 +1,10 @@
 # Java Bot Commands  
   
 ## Table of contents  
-* [Manager](#Manager)  
-* [Bouncer](#Bouncer)  
- * [Lockskip Reasons](#Lockskip-Reasons)  
-* [User](#User)  
+* [Manager](#manager)  
+* [Bouncer](#bouncer)  
+ * [Lockskip Reasons](#lockskip-reasons)  
+* [User](#user)  
   
   
 # Here are some commands that might be useful to you  
