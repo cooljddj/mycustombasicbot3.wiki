@@ -2,7 +2,7 @@
   
 * [Home]()  
 * [Commands](Commands)  
- * [Manager](#manager)  
- * [Bouncer](#bouncer)  
- * [User](#user)  
+ * [Manager](Commands#manager)  
+ * [Bouncer](Commands#bouncer)  
+ * [User](Commands#user)  
 * [Credits](Credits)
