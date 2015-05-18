@@ -8,7 +8,8 @@
   
 ### Credits  
   
-***Editors***:  
+Editors:  
+=======
 COOLJ: [Github](https://github.com/cooljddj) [Plug.dj](https://plug.dj/@/COOLJ)  
   
 The Bouncer: [Github](https://github.com/cooljddj) [Plug.dj](https://plug.dj/@/the-bouncer)  
@@ -16,4 +17,6 @@ The Bouncer: [Github](https://github.com/cooljddj) [Plug.dj](https://plug.dj/@/t
 xBytez: [Github](https://github.com/xbytez) [Plug.dj](https://plug.dj/@/xbytez)  
   
   
-***Creator/Maintainers***:
+Creator/Maintainers:  
+===================
+  
