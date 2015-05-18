@@ -1,6 +1,6 @@
 # Page Menu
   
-* [Home](/)  
+* [Home](https://github.com/cooljddj/mycustombasicbot3/wiki)  
 * [Commands](Commands)  
  * [Manager](Commands#manager)  
  * [Bouncer](Commands#bouncer)  
