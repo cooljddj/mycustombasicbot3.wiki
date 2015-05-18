@@ -1,12 +1,20 @@
 # Java Bot Commands  
-## Here are some commands that might be useful to you  
+  
+## Table of contents  
+* [Manager](#Manager)  
+* [Bouncer](#Bouncer)  
+ * [Lockskip Reasons](#Lockskip-Reasons)  
+* [User](#User)  
+  
+  
+# Here are some commands that might be useful to you  
   
 X specifies a number  
 Arguments between ( ) are optional
 
 
 Manager
--------
+========
 
 |Command | Arguments |  Description |
 |:------:|:---------:|:--------------------------------------:|
@@ -17,7 +25,7 @@ Manager
 |!refresh | NONE | refreshes the browser of whoever runs the bot |
 
 Bouncer
---------
+========
 
 |Command | Arguments |  Description |
 |:------:|:---------:|:--------------------------------------:|
@@ -56,7 +64,7 @@ Bouncer
 |!whois | @user | returns plug related information about user |
 
 Lockskip Reasons
-----------------
+=================
 |Reason |
 |:------:|
 |theme |
@@ -64,7 +72,7 @@ Lockskip Reasons
 |troll |
 
 User
-----
+=====
 
 |Command | Arguments |  Description |
 |:------:|:---------:|:--------------------------------------:|
