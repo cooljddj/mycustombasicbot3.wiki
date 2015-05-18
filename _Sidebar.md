@@ -1,6 +1,6 @@
 # Page Menu
   
-* [Home](home)  
+* [Home]()  
 * [Commands](Commands)  
  * [Manager](#manager)  
  * [Bouncer](#bouncer)  
