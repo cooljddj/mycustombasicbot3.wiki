@@ -55,6 +55,13 @@ Bouncer
 |!voteratio | @user | display the vote statistic for a user |
 |!whois | @user | returns plug related information about user |
 
+Lockskip Reasons
+----------------
+|Reason |
+|:------:|
+|theme |
+|blacklist |
+|troll |
 
 User
 ----
