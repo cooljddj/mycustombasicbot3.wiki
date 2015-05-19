@@ -7,5 +7,5 @@
  * [User](Commands#user)  
 * [Credits](Credits)  
  * [Editors](Credits#editors)  
- * [Creators](Credits#creators)  
+ * [Creators](Credits#creatormaintainers)  
  * [Trap Nation Credits](Credits#trap-nation-credits)  
