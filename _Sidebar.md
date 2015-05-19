@@ -5,4 +5,5 @@
  * [Manager](Commands#manager)  
  * [Bouncer](Commands#bouncer)  
  * [User](Commands#user)  
-* [Credits](Credits)
+* [Credits](Credits)  
+ * [
