@@ -2,7 +2,7 @@
   
 ## Table Of Contents  
 * [Editors](#editors)  
-* [Creators](#creator/maintainers)  
+* [Creators](#creatormaintainers)  
 * [Trap Nation Credits](#trap-nation-credits)  
   
   
