@@ -9,11 +9,11 @@
 ## Credits  
   
 ### Editors:  
-COOLJ: [Github](https://github.com/cooljddj) [Plug.dj](https://plug.dj/@/COOLJ)  
+COOLJ: [Github](https://github.com/cooljddj), [Plug.dj](https://plug.dj/@/COOLJ)  
   
-The Bouncer: [Github](https://github.com/cooljddj) [Plug.dj](https://plug.dj/@/the-bouncer)  
+The Bouncer: [Github](https://github.com/cooljddj), [Plug.dj](https://plug.dj/@/the-bouncer)  
   
-xBytez: [Github](https://github.com/xbytez) [Plug.dj](https://plug.dj/@/xbytez)  
+xBytez: [Github](https://github.com/xbytez), [Plug.dj](https://plug.dj/@/xbytez)  
   
   
 ### Creator/Maintainers:  
@@ -25,6 +25,6 @@ Benzi: [Github](https://github.com/benzi)
   
 ### Trap Nation Credits  
   
-KGTHREAT: [Github](https://github.com/KGTHREAT) [Plug.dj](https://plug.dj/@/KGTHREAT)  
+KGTHREAT: [Github](https://github.com/KGTHREAT), [Plug.dj](https://plug.dj/@/KGTHREAT)  
   
-Trap Nation: [Website](http://alltrapnation.com/) [Youtube](https://www.youtube.com/user/alltrapnation)
+Trap Nation: [Website](http://alltrapnation.com/), [Youtube](https://www.youtube.com/user/alltrapnation)
