@@ -1,2 +1,6 @@
-# Java Bot Wiki
-***Wiki Currently In Progress Of Being Made***
+# Java Bot Wiki  
+  
+About  
+=====
+  
+***Java Bot***
