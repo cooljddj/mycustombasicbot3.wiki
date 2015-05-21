@@ -7,5 +7,5 @@
   
 ***Me, COOLJ***  
 [My Twitter](https://twitter.com/jared_de_lyon)  
-[My Website](http://cooljddj.blogspot.com/)  
+[My Website](http://sites.google.com/site/cooljddj/)  
 [My Github](https://github.com/cooljddj)
