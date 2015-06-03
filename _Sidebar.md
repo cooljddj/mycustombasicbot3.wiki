@@ -1,10 +1,10 @@
-### Page Menu Up ^^^^  
+### Page Menu Above ^^^^  
   
 # Change Log  
-_Key_  
-* Fix  
-+ Add  
-- Removed  
+__Key__  
+[*] Fix  
+[+] Add  
+[-] Removed  
   
 ## The Log  
   
