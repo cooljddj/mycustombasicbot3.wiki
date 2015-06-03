@@ -1,11 +1,14 @@
-# Page Menu
+### Page Menu Up ^^^^  
   
-* [Home](https://github.com/cooljddj/mycustombasicbot3/wiki)  
-* [Commands](Commands)  
- * [Manager](Commands#manager)  
- * [Bouncer](Commands#bouncer)  
- * [User](Commands#user)  
-* [Credits](Credits)  
- * [Editors](Credits#editors)  
- * [Creators](Credits#creatormaintainers)  
- * [Trap Nation Credits](Credits#trap-nation-credits)  
+# Change Log  
+_Key_  
+* Fix  
++ Add  
+- Removed  
+  
+## The Log  
+  
+__Version 1.2__  
+- Removed the AFK Removal system  
++ Set !dclookup(or !dc) time to 120Min(or 2Hr)  
+* Fixed the !credits command to suit the creators/editors
