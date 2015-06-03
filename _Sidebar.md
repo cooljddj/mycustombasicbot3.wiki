@@ -14,4 +14,4 @@ __Version 1.2__
 [*] Fixed the !credits command to suit the creators/editors
 [+] Added the !changelog command  
   
-_For a full change log visit_
+_For a full change log click [here](/changelog)_
