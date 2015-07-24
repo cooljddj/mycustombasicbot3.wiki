@@ -3,11 +3,14 @@ __Key__
 [*] Fix  
 [+] Add  
 [-] Removed  
-  
+[^] Updated  
+    
 ## The Log  
   
 __Version 1.3__  
 [-] Removed the !credits Command  
+[^] Updated Staff Change Log and Wiki  
+[+] Created User Change Log  
   
 __Version 1.2__  
 [-] Removed the AFK Removal system  
