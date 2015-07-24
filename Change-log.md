@@ -6,6 +6,9 @@ __Key__
   
 ## The Log  
   
+__Version 1.3__  
+[-] Removed the !credits Command  
+  
 __Version 1.2__  
 [-] Removed the AFK Removal system  
 [+] Set !dclookup(or !dc) time to 120Min(or 2Hr)  
